@@ -19,3 +19,13 @@ Cuarto paso, una vez finalizada la instalación de las dependencias debes observ
 
 Quinto paso ahora debemos comprimir todos los archivos en un zip con la diferencia que tenemos la carpeta vendor
 ![](https://i.imgur.com/SV0Zr5D.png)
+
+Sexto paso, en nuestro servidor ya sea cPanel, Plesk o cualquier otro debemos dirigirnos a nuestro gestor de archivos. En la siguiente imagen puedes obtener una referencia de Plesk.
+Normalmente los servidores tienes archivos por defecto, si es tu caso debes borrarlos todos dejar vacío
+
+![](https://i.imgur.com/4ZMfi1n.png)
+
+Agarra y arrastre tu archivo .zip comprimido, luego lo debes descomprimir como se muestra en las imagenes
+![](https://i.imgur.com/LwHd8Nn.png)
+![](https://i.imgur.com/EZRIkIk.png)
+![](https://i.imgur.com/Y3qGtoU.png)
