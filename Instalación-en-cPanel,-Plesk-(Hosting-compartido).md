@@ -57,5 +57,5 @@ __Último paso__ debes de apuntar tu servidor a la carpeta `public` :)
 
 ----
 
-__(Importar SQL Base de datos) Septimo__ paso, Acede a tu phpMyAdmin y procede a importar el SQL que contiene la estructura básica. ![micro-cms.sql](https://github.com/leifermendez/micro-cms/blob/main/micro-cms.sql)
+__(Importar SQL Base de datos) Septimo__ paso, Acede a tu phpMyAdmin y procede a importar el SQL que contiene la estructura básica. [micro-cms.sql](https://github.com/leifermendez/micro-cms/blob/main/micro-cms.sql)
 
